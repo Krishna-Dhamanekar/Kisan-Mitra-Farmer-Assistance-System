@@ -29,7 +29,7 @@ Kisan-Mitra leverages AI-driven market analysis to guide farmers on **when to se
 - **Krishna Dhamanekar** – Team Leader  
 - **Paras Gorwade**  
 - **Ahethesham**  
-- **Manbidu**
+- **Manabendu Karfa**
 
 ## License
 This project is developed for academic and educational purposes.
